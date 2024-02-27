@@ -379,10 +379,10 @@ a:visited, span.MsoHyperlinkFollowed
 	margin-bottom:10.0pt;
 	line-height:115%;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
+	{size:595.3pt 841.9pt;
 	margin:2.0cm 42.5pt 2.0cm 3.0cm;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -444,11 +444,17 @@ table.MsoTableGrid
 <body lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='line-height:150%'><i style='mso-bidi-font-style:normal'><span
-lang=EN-US style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif";
-mso-ansi-language:EN-US'>UC</span></i><i style='mso-bidi-font-style:normal'><span
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:16.0pt;mso-bidi-font-size:
+14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Сценарий
+использования<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='line-height:150%'><a name=UC1></a><i
+style='mso-bidi-font-style:normal'><span lang=EN-US style='font-size:14.0pt;
+line-height:150%;font-family:"Times New Roman","serif";mso-ansi-language:EN-US'>UC</span></i><i
+style='mso-bidi-font-style:normal'><span style='font-size:14.0pt;line-height:
+150%;font-family:"Times New Roman","serif"'> – 1.</span></i><span
 style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-– 1.</span></i><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
 Главная страница <o:p></o:p></span></p>
 
 <p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
@@ -486,10 +492,13 @@ normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Ro
 -- | -- | -- | --
 1 | Пользователь | Перешёл на страницу посредством   ввода URL-адреса |  
 2 | Система | Открывает форму Вход в систему.   Поля ввода:   - ФИО   - Пароль   Кнопка:   - Войти   - Зарегистрироваться    - Гостевой вход   -Восстановить пароль |  
-3 | Пользователь | Нажимает «Гостевой вход» | 3.1. Нажимает   «Зарегистрироваться»:   - система перенаправляет к UC   – 2. Регистрация   3.2. Нажимает «Войти»:   - система перенаправляет к UC   –6. ЛК    3.3. Нажимает «Восстановить   пароль»   - система перенаправляет к UC-7 Восстановление пароля.
+3 | Пользователь | Нажимает «Гостевой вход» | 3.1. Нажимает   «Зарегистрироваться»:   - система перенаправляет к UC   – 2. Регистрация   3.2. Нажимает «Войти»:   - система перенаправляет к UC   –6. ЛК    3.2. Нажимает «Восстановить   пароль»   - система перенаправляет к UC-7 Восстановление пароля.
 4 | Система | Перенаправляет к UC   – 3. Тест |  
 
 
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:16.0pt;
+mso-bidi-font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
