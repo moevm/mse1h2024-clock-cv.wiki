@@ -1,5 +1,13 @@
 [Сценарий использования.pdf](https://github.com/moevm/mse1h2024-clock-cv/files/14424733/default.pdf)
 
+Сценарий использования
+UC – 1. Главная страница 
+Система: вход в систему.
+Действующие лица: любой пользователь, заинтересовавшийся в продукте.
+Цель: войти в систему как гость.
+Триггер: пользователь захотел пройти тест «рисование часов».
+Результат: пользователь входит в систему как гость.
+Переход к юзкейсу: осуществляется посредством ввода URL-адреса.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -446,49 +454,6 @@ table.MsoTableGrid
 <body lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 <!--StartFragment-->
 
-<p class=MsoNormal align=center style='text-align:center;line-height:150%'><b
-style='mso-bidi-font-weight:normal'><span style='font-size:16.0pt;mso-bidi-font-size:
-14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Сценарий
-использования<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='line-height:150%'><a name=UC1></a><i
-style='mso-bidi-font-style:normal'><span lang=EN-US style='font-size:14.0pt;
-line-height:150%;font-family:"Times New Roman","serif";mso-ansi-language:EN-US'>UC</span></i><i
-style='mso-bidi-font-style:normal'><span style='font-size:14.0pt;line-height:
-150%;font-family:"Times New Roman","serif"'> – 1.</span></i><span
-style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-Главная страница <o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Система:</span></b><span
-style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-вход в систему.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Действующие
-лица:</span></b><span style='font-size:14.0pt;line-height:150%;font-family:
-"Times New Roman","serif"'> любой пользователь, заинтересовавшийся в продукте.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Цель:</span></b><span
-style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-войти в систему как гость.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Триггер:</span></b><span
-style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-пользователь захотел пройти тест «рисование часов».<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Результат:</span></b><span
-style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>
-пользователь входит в систему как гость.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><b style='mso-bidi-font-weight:
-normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Roman","serif"'>Переход
-к юзкейсу:</span></b><span style='font-size:14.0pt;line-height:150%;font-family:
-"Times New Roman","serif"'> осуществляется посредством ввода URL-адреса.<o:p></o:p></span></p>
-
 
 № шага | Действующее лицо | Шаг/Действие | Альтернативный сценарий
 -- | -- | -- | --
@@ -503,29 +468,3 @@ normal'><span style='font-size:14.0pt;line-height:150%;font-family:"Times New Ro
 </body>
 
 </html>
-Сценарий использования
-UC – 1. Главная страница 
-Система: вход в систему.
-Действующие лица: любой пользователь, заинтересовавшийся в продукте.
-Цель: войти в систему как гость.
-Триггер: пользователь захотел пройти тест «рисование часов».
-Результат: пользователь входит в систему как гость.
-Переход к юзкейсу: осуществляется посредством ввода URL-адреса.
-№ шага	Действующее лицо	Шаг/Действие	Альтернативный сценарий
-1	Пользователь	Перешёл на страницу посредством ввода URL-адреса	
-2	Система	Открывает форму Вход в систему.
-Поля ввода:
-- ФИО
-- Пароль
-Кнопка:
-- Войти
-- Зарегистрироваться 
-- Гостевой вход
--Восстановить пароль	
-3	Пользователь	Нажимает «Гостевой вход»	3.1. Нажимает «Зарегистрироваться»:
-- система перенаправляет к [UC – 2](https://github.com/moevm/mse1h2024-clock-cv/wiki/Use-Case/_edit#UC2). Регистрация
-3.2. Нажимает «Войти»:
-- система перенаправляет к [UC –6](https://github.com/moevm/mse1h2024-clock-cv/wiki/Use-Case/_edit#UC6). ЛК 
-3.2. Нажимает «Восстановить пароль»
-- система перенаправляет к [UC-7](https://github.com/moevm/mse1h2024-clock-cv/wiki/Use-Case/_edit#UC7) Восстановление пароля.
-4	Система	Перенаправляет к [UC – 3.](https://github.com/moevm/mse1h2024-clock-cv/wiki/Use-Case/_edit#UC3) Тест
